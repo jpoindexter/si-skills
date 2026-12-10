@@ -32,3 +32,9 @@ Or manually: clone and symlink the folders under `skills/` into your agent's ski
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## A task to try
+
+Before estimating a migration, compare it with completed migrations of similar scope and explain how their outcomes change the estimate.
+
+Open [si-outside-view](skills/si-outside-view/SKILL.md).
